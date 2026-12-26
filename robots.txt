@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jenny0970775481-code.github.io/sitemap.xml
